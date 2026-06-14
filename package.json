@@ -1,0 +1,23 @@
+{
+  "name": "cursor-ai",
+  "version": "1.0.0",
+  "description": "AI Website Builder Agent",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/genai": "^2.8.0",
+    "@google/generative-ai": "^0.24.1",
+    "child_process": "^1.0.2",
+    "dotenv": "^17.4.2",
+    "fs": "^0.0.1-security",
+    "os": "^0.1.2",
+    "readline-sync": "^1.4.10",
+    "util": "^0.12.5"
+  }
+}
